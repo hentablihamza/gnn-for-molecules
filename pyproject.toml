@@ -9,7 +9,7 @@ description = "Graph neural networks on molecules, explained from scratch: graph
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "Hentabli Hamza" }]
+authors = [{ name = "Hamza Hentabli" }]
 keywords = [
     "graph-neural-networks", "cheminformatics", "rdkit", "molecular-property-prediction",
     "message-passing", "graph-convolution", "tox21", "toxicity", "drug-discovery",
